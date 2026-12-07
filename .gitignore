@@ -1,0 +1,22 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+.vscode/
+.idea/
+*.iml
+
+# Android/Capacitor local and generated files
+android/.gradle/
+android/local.properties
+android/**/build/
+android/captures/
+android/.idea/
+android/*.iml
+*.jks
+*.keystore
+
+# VRM/GLB models can be very large; keep them local unless deliberately added.
+public/assets/*.vrm
+public/assets/*.glb
+public/assets/*.gltf

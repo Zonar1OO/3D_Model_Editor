@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VRM Аниматор</string>
+    <string name="title_activity_main">VRM Аниматор</string>
+    <string name="package_name">com.zonar1oo.vrmanimator</string>
+    <string name="custom_url_scheme">com.zonar1oo.vrmanimator</string>
+</resources>
