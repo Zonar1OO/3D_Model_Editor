@@ -1,0 +1,10 @@
+{
+  "appId": "com.zonar1oo.vrmanimator",
+  "appName": "VRM Animator",
+  "webDir": "dist",
+  "backgroundColor": "#0b0f17",
+  "android": {
+    "backgroundColor": "#0b0f17",
+    "allowMixedContent": false
+  }
+}
